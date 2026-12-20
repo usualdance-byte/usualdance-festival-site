@@ -1,7 +1,9 @@
 import {
+  ABOUT_TEXT,
   AWARD_HIGHLIGHTS,
   EDITION_STATS,
   FAQ_ITEMS,
+  FOUNDER,
   JUDGES,
   LAST_EDITION,
   NEXT_EDITION,
@@ -18,7 +20,7 @@ const CONTACT = `## Contato
 export const MD_PAGES: Record<string, string> = {
   "/": `# Usualdance Festival
 
-${NEXT_EDITION.number}: ${NEXT_EDITION.dateLabel}, ${VENUE.name}, Votuporanga/SP. O festival terá Mostra Competitiva e Mostra Avaliada.
+${NEXT_EDITION.name}: ${NEXT_EDITION.dateLabel}, ${VENUE.name}, Votuporanga/SP. O festival terá Mostra Competitiva e Mostra Avaliada.
 
 ## Perguntas frequentes
 ${FAQ_ITEMS.filter((i) => !i.question.startsWith("Quais modalidades"))
@@ -26,6 +28,24 @@ ${FAQ_ITEMS.filter((i) => !i.question.startsWith("Quais modalidades"))
   .join("\n\n")}
 
 ${CONTACT}
+`,
+  "/sobre": `# Sobre o Usualdance Festival
+
+${ABOUT_TEXT}
+
+## História
+${FESTIVAL_HISTORY.text}
+
+## Idealizador
+${FOUNDER.bio}
+
+${CONTACT}
+`,
+  "/contato": `# Contato
+
+${CONTACT}
+
+Local do festival: ${VENUE.name}, ${VENUE.street}, ${VENUE.city}/${VENUE.state}.
 `,
   "/ultima-edicao": `# Última edição (${LAST_EDITION.date})
 

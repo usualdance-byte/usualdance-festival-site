@@ -1,3 +1,5 @@
+import LiteYouTube from "./LiteYouTube";
+
 export default function YouTubeEmbed({
   videoId,
   title,
@@ -17,18 +19,7 @@ export default function YouTubeEmbed({
   thumbnailVideoId?: string;
 }) {
   if (mode === "inline") {
-    return (
-      <div className={`relative overflow-hidden rounded-2xl ${aspectClassName}`}>
-        <iframe
-          src={`https://www.youtube.com/embed/${videoId}`}
-          title={title}
-          loading="lazy"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowFullScreen
-          className="absolute inset-0 h-full w-full"
-        />
-      </div>
-    );
+    return <LiteYouTube videoId={videoId} title={title} aspectClassName={aspectClassName} />;
   }
 
   const isPlaylist = videoId.startsWith("videoseries?list=");

@@ -69,6 +69,16 @@ export default function Footer() {
             </h2>
             <ul className="mt-4 space-y-2 text-sm text-muted">
               <li>
+                <Link href="/sobre" className="transition hover:text-accent">
+                  Sobre
+                </Link>
+              </li>
+              <li>
+                <Link href="/contato" className="transition hover:text-accent">
+                  Contato
+                </Link>
+              </li>
+              <li>
                 <Link href="/ultima-edicao" className="transition hover:text-accent">
                   Última edição
                 </Link>

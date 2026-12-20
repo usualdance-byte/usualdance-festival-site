@@ -9,7 +9,7 @@ export const LAST_EDITION = {
 };
 
 export const NEXT_EDITION = {
-  number: "5ª edição",
+  name: "Usualdance Festival 2027",
   dateLabel: "17 de julho de 2027",
   date: "2027-07-17",
 };
@@ -153,7 +153,7 @@ export const FAQ_ITEMS = [
   {
     question: "Quando será a próxima edição do Usualdance Festival?",
     answer:
-      "A 5ª edição acontece em 17 de julho de 2027. Entre no grupo do WhatsApp para ser avisado(a) das novidades.",
+      "O Usualdance Festival 2027 acontece em 17 de julho de 2027. Entre no grupo do WhatsApp para ser avisado(a) das novidades.",
     linkText: "grupo do WhatsApp",
     linkHref: WHATSAPP_GROUP_URL,
   },

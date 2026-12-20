@@ -21,7 +21,7 @@ import {
 export const metadata: Metadata = pageMetadata({
   title: "Usualdance Festival 2027 — 17 de julho em Votuporanga/SP",
   description:
-    "5ª edição do Usualdance Festival: 17 de julho de 2027, na Concha Acústica, em Votuporanga/SP. Mostra Competitiva e Mostra Avaliada.",
+    "Usualdance Festival 2027: 17 de julho, na Concha Acústica, em Votuporanga/SP. Mostra Competitiva e Mostra Avaliada.",
   path: "/",
 });
 
@@ -30,12 +30,12 @@ export default function HomePage() {
     <>
       {/* HERO */}
       <PageHero
-        eyebrow={`${NEXT_EDITION.number} · ${NEXT_EDITION.dateLabel}`}
+        eyebrow={NEXT_EDITION.dateLabel}
         title={
           <>
             Usualdance{" "}
             <br />
-            Festival
+            Festival 2027
           </>
         }
         description="Concha Acústica · Votuporanga/SP"
@@ -65,8 +65,7 @@ export default function HomePage() {
           <JsonLd data={nextEventSchema} />
           <h2 className="font-display text-3xl text-black sm:text-4xl">O palco já tem data.</h2>
           <p className="mt-4 text-base leading-relaxed text-neutral-700 sm:text-lg">
-            Em {NEXT_EDITION.dateLabel}, a Concha Acústica volta a ser da dança. A{" "}
-            {NEXT_EDITION.number} do Usualdance Festival terá Mostra Competitiva e Mostra
+            Em {NEXT_EDITION.dateLabel}, a Concha Acústica volta a ser da dança. O Usualdance Festival 2027 terá Mostra Competitiva e Mostra
             Avaliada, em Votuporanga/SP. Comece a ensaiar: as novidades vêm aí.
           </p>
         </div>

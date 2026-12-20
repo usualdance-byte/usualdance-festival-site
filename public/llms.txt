@@ -1,6 +1,6 @@
 # Usualdance Festival
 
-> Festival de dança em Votuporanga/SP. A 5ª edição acontece em 17 de julho de 2027, na Concha Acústica "Prof. Geraldo Alves Machado", com Mostra Competitiva e Mostra Avaliada.
+> Festival de dança em Votuporanga/SP. O Usualdance Festival 2027 acontece em 17 de julho de 2027, na Concha Acústica "Prof. Geraldo Alves Machado", com Mostra Competitiva e Mostra Avaliada.
 
 ## Quando usar o Usualdance Festival
 - Saber a data, o local e o formato da edição 2027.
@@ -18,6 +18,8 @@
 
 ## Páginas
 - [Início](https://festival.usualdance.com/): edição 2027 e perguntas frequentes
+- [Sobre](https://festival.usualdance.com/sobre): o festival, a história e o idealizador
+- [Contato](https://festival.usualdance.com/contato): canais da organização
 - [Última edição](https://festival.usualdance.com/ultima-edicao): retrospectiva de 2026
 - [Galeria](https://festival.usualdance.com/galeria): arquivo das edições
 - [Política de Privacidade](https://festival.usualdance.com/politica-de-privacidade)
