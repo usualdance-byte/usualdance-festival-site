@@ -11,7 +11,7 @@ const ROUTES: {
   changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"];
   priority: number;
 }[] = [
-  { path: "/", lastModified: "2026-08-12", changeFrequency: "weekly", priority: 1.0 },
+  { path: "/", lastModified: "2026-12-19", changeFrequency: "weekly", priority: 1.0 },
   { path: "/ultima-edicao", lastModified: "2026-08-12", changeFrequency: "monthly", priority: 0.8 },
   { path: "/galeria", lastModified: "2026-08-12", changeFrequency: "monthly", priority: 0.6 },
   { path: "/politica-de-privacidade", lastModified: "2026-08-05", changeFrequency: "yearly", priority: 0.1 },

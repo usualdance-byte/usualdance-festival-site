@@ -37,7 +37,7 @@ export default function GaleriaPage() {
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl sm:aspect-square">
               <Image
                 src="/images/festival-foto-06.webp"
-                alt="Bailarinas de ballet em pontas no palco da Usualdance Festival 2026"
+                alt="Bailarinas de ballet em pontas no palco do Usualdance Festival 2026"
                 fill
                 sizes="(min-width: 640px) 280px, 100vw"
                 className="object-cover"

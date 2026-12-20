@@ -26,7 +26,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} — Nos vemos em 2027`,
+    default: `${SITE_NAME} — 17 de julho de 2027, Votuporanga/SP`,
     template: `%s | ${SITE_NAME}`,
   },
 };

@@ -8,20 +8,20 @@ import PageHero from "@/components/PageHero";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import YouTubeEmbed from "@/components/YouTubeEmbed";
 import { pageMetadata } from "@/lib/seo";
-import { faqSchema } from "@/lib/schema";
-import { ABOUT_TEXT, FAQ_ITEMS, FOUNDER, LAST_EDITION } from "@/lib/festival-data";
+import { faqSchema, nextEventSchema } from "@/lib/schema";
+import { ABOUT_TEXT, FAQ_ITEMS, FOUNDER, HERO_SLIDES, LAST_EDITION, NEXT_EDITION } from "@/lib/festival-data";
 import {
   EXTERNAL,
   GOOGLE_MAPS_EMBED_URL,
-  SITE_SLOGAN,
   VENUE,
   WHATSAPP_GERAL,
+  WHATSAPP_GROUP_URL,
 } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Usualdance Festival — Nos vemos em 2027",
+  title: "Usualdance Festival 2027 — 17 de julho em Votuporanga/SP",
   description:
-    "Inscreva-se para saber em primeira mão quando abrem as inscrições da próxima edição do Usualdance Festival, em Votuporanga/SP.",
+    "5ª edição do Usualdance Festival: 17 de julho de 2027, na Concha Acústica, em Votuporanga/SP. Mostra Competitiva e Mostra Avaliada.",
   path: "/",
 });
 
@@ -30,20 +30,23 @@ export default function HomePage() {
     <>
       {/* HERO */}
       <PageHero
-        eyebrow="Nos vemos em 2027"
+        eyebrow={`${NEXT_EDITION.number} · ${NEXT_EDITION.dateLabel}`}
         title={
           <>
-            Usualdance
+            Usualdance{" "}
             <br />
             Festival
           </>
         }
-        description={SITE_SLOGAN}
+        description="Concha Acústica · Votuporanga/SP"
         image="/images/festival-hero-mostra-competitiva.webp"
-        imageAlt="Apresentação na Usualdance Festival 2026"
+        imageAlt="Apresentação no Usualdance Festival 2026"
+        slides={HERO_SLIDES}
       >
         <a
-          href="#captacao"
+          href={WHATSAPP_GROUP_URL}
+          target="_blank"
+          rel="noopener noreferrer"
           className="inline-flex items-center justify-center rounded-full bg-lime px-7 py-3 text-sm font-bold uppercase tracking-wide text-black transition hover:brightness-95"
         >
           Quero ser avisado(a)
@@ -55,6 +58,19 @@ export default function HomePage() {
           Ver última edição
         </Link>
       </PageHero>
+
+      {/* EDIÇÃO 2027 */}
+      <section className="bg-neutral-100">
+        <div className="mx-auto max-w-3xl px-4 py-16 text-center sm:px-6 lg:px-8">
+          <JsonLd data={nextEventSchema} />
+          <h2 className="font-display text-3xl text-black sm:text-4xl">O palco já tem data.</h2>
+          <p className="mt-4 text-base leading-relaxed text-neutral-700 sm:text-lg">
+            Em {NEXT_EDITION.dateLabel}, a Concha Acústica volta a ser da dança. A{" "}
+            {NEXT_EDITION.number} do Usualdance Festival terá Mostra Competitiva e Mostra
+            Avaliada, em Votuporanga/SP. Comece a ensaiar: as novidades vêm aí.
+          </p>
+        </div>
+      </section>
 
       {/* TEASER */}
       <section className="border-t border-white/10 bg-surface">
@@ -93,21 +109,23 @@ export default function HomePage() {
       </section>
 
       {/* SOBRE */}
-      <section id="sobre" className="mx-auto max-w-5xl px-4 py-16 sm:px-6 lg:px-8">
+      <section id="sobre" className="bg-neutral-100">
+        <div className="mx-auto max-w-5xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid items-center gap-10 sm:grid-cols-2">
           <div className="text-center sm:text-left">
-            <h2 className="font-display text-3xl text-white sm:text-4xl">Sobre o festival</h2>
-            <p className="mt-4 text-sm leading-relaxed text-muted sm:text-base">{ABOUT_TEXT}</p>
+            <h2 className="font-display text-3xl text-black sm:text-4xl">Sobre o festival</h2>
+            <p className="mt-4 text-sm leading-relaxed text-neutral-700 sm:text-base">{ABOUT_TEXT}</p>
           </div>
           <div className="relative mx-auto aspect-[4/5] w-full max-w-sm overflow-hidden rounded-2xl">
             <Image
               src="/images/festival-foto-14.webp"
-              alt="Apresentação de dança na Usualdance Festival 2026"
+              alt="Apresentação de dança no Usualdance Festival 2026"
               fill
               sizes="(min-width: 640px) 400px, 100vw"
               className="object-cover object-top"
             />
           </div>
+        </div>
         </div>
       </section>
 
@@ -158,13 +176,15 @@ export default function HomePage() {
       </section>
 
       {/* FAQ */}
-      <section className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
-        <h2 className="text-center font-display text-3xl text-white sm:text-4xl">
+      <section className="bg-neutral-100">
+        <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
+        <h2 className="text-center font-display text-3xl text-black sm:text-4xl">
           Perguntas frequentes
         </h2>
         <div className="mt-8">
           <JsonLd data={faqSchema(FAQ_ITEMS)} />
           <Faq items={FAQ_ITEMS} />
+        </div>
         </div>
       </section>
 

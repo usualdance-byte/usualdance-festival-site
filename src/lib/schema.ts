@@ -1,3 +1,4 @@
+import { NEXT_EDITION } from "./festival-data";
 import { EMAIL, SITE_NAME, SITE_URL, SOCIAL, VENUE } from "./site";
 
 const SOCIAL_PROFILES = [SOCIAL.instagram, SOCIAL.tiktok, SOCIAL.youtube];
@@ -50,6 +51,20 @@ export const eventSeriesSchema = {
       addressCountry: "BR",
     },
   },
+};
+
+export const nextEventSchema = {
+  "@context": "https://schema.org",
+  "@type": "DanceEvent",
+  name: `${SITE_NAME} 2027`,
+  description: "5ª edição, com Mostra Competitiva e Mostra Avaliada.",
+  url: SITE_URL,
+  image: `${SITE_URL}/images/og-image.jpg`,
+  startDate: NEXT_EDITION.date,
+  eventStatus: "https://schema.org/EventScheduled",
+  eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+  location: eventSeriesSchema.location,
+  organizer: eventSeriesSchema.organizer,
 };
 
 export function faqSchema(items: { question: string; answer: string }[]) {

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { WHATSAPP_GROUP_URL } from "@/lib/site";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -60,6 +61,14 @@ export default function LeadForm({ id }: { id?: string }) {
           Você vai ser avisado(a) em primeira mão assim que a próxima edição do
           Usualdance Festival for anunciada.
         </p>
+        <a
+          href={WHATSAPP_GROUP_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-6 inline-flex items-center justify-center rounded-full bg-lime px-7 py-3 text-sm font-bold uppercase tracking-wide text-black transition hover:brightness-95"
+        >
+          Entrar no grupo do WhatsApp
+        </a>
       </div>
     );
   }

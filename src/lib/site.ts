@@ -2,6 +2,8 @@ export const SITE_URL = "https://festival.usualdance.com";
 export const SITE_NAME = "Usualdance Festival";
 export const SITE_SLOGAN = "Dança, mostra e competição em Votuporanga";
 
+export const WHATSAPP_GROUP_URL = "https://chat.whatsapp.com/DXMyKSsLHL6KSKO5bAFWE6";
+
 export const PHONE_DISPLAY = "+55 17 99789-8187";
 export const PHONE_E164 = "5517997898187";
 export const EMAIL = "festival@usualdance.com";

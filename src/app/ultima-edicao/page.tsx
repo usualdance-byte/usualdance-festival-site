@@ -34,7 +34,7 @@ export default function UltimaEdicaoPage() {
         title="Confira a última edição"
         description={`Realizada em ${LAST_EDITION.date}.`}
         image="/images/festival-hero-ultima-edicao.webp"
-        imageAlt="Grupo em pé no palco da Usualdance Festival 2026"
+        imageAlt="Grupo em pé no palco do Usualdance Festival 2026"
       />
 
       {/* NÚMEROS */}

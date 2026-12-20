@@ -1,3 +1,5 @@
+import { WHATSAPP_GROUP_URL } from "./site";
+
 // Conteúdo extraído da edição 2026 (festival.usualdance.com), reescrito
 // para tom de retrospectiva/captação — não é mais uma página de inscrição ativa.
 
@@ -5,6 +7,40 @@ export const LAST_EDITION = {
   date: "11 de julho de 2026",
   year: "2026",
 };
+
+export const NEXT_EDITION = {
+  number: "5ª edição",
+  dateLabel: "17 de julho de 2027",
+  date: "2027-07-17",
+};
+
+export const HERO_SLIDES = [
+  {
+    src: "/images/festival-hero-mostra-competitiva.webp",
+    alt: "Grupo de dança no palco da Concha Acústica no Usualdance Festival 2026, em Votuporanga/SP",
+    position: "50% 35%",
+  },
+  {
+    src: "/images/festival-foto-14.webp",
+    alt: "Bailarinas de vestido vermelho dançando com fitas no Usualdance Festival 2026",
+    position: "50% 40%",
+  },
+  {
+    src: "/images/festival-foto-20.webp",
+    alt: "Três bailarinas de balé clássico no palco do Usualdance Festival 2026",
+    position: "50% 30%",
+  },
+  {
+    src: "/images/festival-foto-09.webp",
+    alt: "Solo de dançarina sob o foco de luz no Usualdance Festival 2026",
+    position: "50% 30%",
+  },
+  {
+    src: "/images/festival-foto-07.webp",
+    alt: "Grupo com saias floridas em apresentação no Usualdance Festival 2026",
+    position: "50% 45%",
+  },
+];
 
 export const FOUNDER = {
   name: "Ticko Bboy",
@@ -117,14 +153,18 @@ export const FAQ_ITEMS = [
   {
     question: "Quando será a próxima edição do Usualdance Festival?",
     answer:
-      "Ainda estamos definindo a data da próxima edição. Deixe seu nome, e-mail e WhatsApp aqui no site para ser avisado em primeira mão assim que abrirmos as inscrições.",
-    linkText: "aqui no site",
-    linkHref: "#captacao",
+      "A 5ª edição acontece em 17 de julho de 2027. Entre no grupo do WhatsApp para ser avisado(a) das novidades.",
+    linkText: "grupo do WhatsApp",
+    linkHref: WHATSAPP_GROUP_URL,
   },
   {
     question: "Onde acontece o festival?",
     answer:
-      'A próxima edição também será na Concha Acústica "Prof. Geraldo Alves Machado", em Votuporanga/SP — o mesmo local da última edição.',
+      'Na Concha Acústica "Prof. Geraldo Alves Machado", em Votuporanga/SP.',
+  },
+  {
+    question: "Qual é o formato da edição 2027?",
+    answer: "O festival terá Mostra Competitiva e Mostra Avaliada.",
   },
   {
     question: "Quais modalidades de dança participam?",
@@ -133,7 +173,6 @@ export const FAQ_ITEMS = [
   },
   {
     question: "Como funciona a premiação?",
-    answer:
-      "A premiação é por método de nota (threshold): medalhas de Ouro, Prata e Bronze para médias acima de 9.0, 8.0 e 7.0, respectivamente, além de prêmios especiais como Melhor Bailarino(a), Melhor Coreógrafo(a) e Troféu Voto Popular.",
+    answer: "A premiação da edição 2027 será divulgada no regulamento.",
   },
 ];

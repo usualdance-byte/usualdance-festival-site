@@ -1,4 +1,5 @@
 import Image from "next/image";
+import HeroCarousel, { type HeroSlide } from "./HeroCarousel";
 
 export default function PageHero({
   eyebrow,
@@ -9,6 +10,7 @@ export default function PageHero({
   imageAlt,
   imageObjectPosition,
   imageObjectPositionSm,
+  slides,
   logo,
   logoAlt,
   children,
@@ -21,6 +23,7 @@ export default function PageHero({
   imageAlt: string;
   imageObjectPosition?: string;
   imageObjectPositionSm?: string;
+  slides?: HeroSlide[];
   logo?: string;
   logoAlt?: string;
   children?: React.ReactNode;
@@ -31,20 +34,24 @@ export default function PageHero({
       {imageObjectPositionSm && (
         <style>{`#${heroId}{object-position:${imageObjectPosition ?? "50% 35%"}}@media(min-width:640px){#${heroId}{object-position:${imageObjectPositionSm}}}`}</style>
       )}
-      <div className="absolute inset-0">
-        <Image
-          id={heroId}
-          src={image}
-          alt={imageAlt}
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover"
-          style={imageObjectPositionSm ? undefined : { objectPosition: imageObjectPosition ?? "50% 35%" }}
-        />
-      </div>
-      <div className="absolute inset-0 bg-black/40" />
-      <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(0,0,0,0.7)_0%,rgba(0,0,0,0.2)_40%,transparent_65%)]" />
+      {slides ? (
+        <HeroCarousel slides={slides} />
+      ) : (
+        <div className="absolute inset-0">
+          <Image
+            id={heroId}
+            src={image}
+            alt={imageAlt}
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover"
+            style={imageObjectPositionSm ? undefined : { objectPosition: imageObjectPosition ?? "50% 35%" }}
+          />
+        </div>
+      )}
+      <div className="pointer-events-none absolute inset-0 bg-black/40" />
+      <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_top,rgba(0,0,0,0.7)_0%,rgba(0,0,0,0.2)_40%,transparent_65%)]" />
       <div className="relative mx-auto flex min-h-[90vh] max-w-7xl flex-col justify-end px-4 pb-14 pt-28 text-center sm:px-6 sm:text-left lg:px-8">
         <div className="mx-auto max-w-xl px-5 sm:mx-0 sm:px-0">
           {logo && (

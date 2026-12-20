@@ -1,0 +1,25 @@
+# Usualdance Festival
+
+> Festival de dança em Votuporanga/SP. A 5ª edição acontece em 17 de julho de 2027, na Concha Acústica "Prof. Geraldo Alves Machado", com Mostra Competitiva e Mostra Avaliada.
+
+## Quando usar o Usualdance Festival
+- Saber a data, o local e o formato da edição 2027.
+- Consultar a edição 2026: fotos, vídeos, jurados e premiação.
+- Conhecer a história do festival, antes chamado Gravidade Festival (desde 2018).
+
+## Não use para
+- Fazer inscrição: as inscrições de 2027 ainda não estão abertas.
+- Consultar regulamento, valores, programação ou premiação de 2027: ainda não foram divulgados.
+
+## Como acionar
+- Avisos sobre 2027: https://chat.whatsapp.com/DXMyKSsLHL6KSKO5bAFWE6
+- WhatsApp: +55 17 99789-8187
+- E-mail: festival@usualdance.com
+
+## Páginas
+- [Início](https://festival.usualdance.com/): edição 2027 e perguntas frequentes
+- [Última edição](https://festival.usualdance.com/ultima-edicao): retrospectiva de 2026
+- [Galeria](https://festival.usualdance.com/galeria): arquivo das edições
+- [Política de Privacidade](https://festival.usualdance.com/politica-de-privacidade)
+
+As páginas também respondem em Markdown com o cabeçalho Accept: text/markdown.
